@@ -1,0 +1,11 @@
+.git
+.gitignore
+README.md
+.DS_Store
+.env.local
+*.log
+tmp/
+vendor/
+coverage/
+.idea/
+.vscode/
